@@ -1,0 +1,6 @@
+
+langchain==1.0.4
+langgraph==1.0.3
+langgraph-prebuilt==1.0.5
+scikit-learn==1.10.0
+numpy==2.6.0

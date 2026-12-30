@@ -1,0 +1,28 @@
+
+# Python cache
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Virtual environment
+.venv/
+.venv-check/
+venv/
+
+# Environment variables and API keys
+.env
+.env.*
+
+# Generated model files
+*.pkl
+*.joblib
+
+# IDE settings
+.vscode/
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
