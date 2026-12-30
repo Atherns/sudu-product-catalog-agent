@@ -168,7 +168,3 @@ The alias dictionary and matching improvements were developed using the supplied
 - Independent test queries are needed to assess generalisation.
 - The current checkpoint uses in-memory storage and does not persist across application restarts.
 - A production deployment could use a persistent database-backed checkpointer and a more advanced semantic retrieval model.
-
-## 12. Author
-
-Developed as part of the Sudu Product Catalog Research Agent technical assessment.
